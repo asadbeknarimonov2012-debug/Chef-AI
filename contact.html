@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chef AI — Aloqa</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">👨‍🍳</span>
+        <span class="brand-title">Chef <span class="brand-sub">AI</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Kirish</a></li>
+        <li><a href="recipes.html" class="nav-link">Taomlar (AI)</a></li>
+        <li><a href="contact.html" class="nav-link active">Aloqa</a></li>
+        <li>
+          <a href="likes.html" class="nav-link">
+            Yoqtirganlar <span class="like-count-badge" style="display:none;">0</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" aria-label="Rejimni almashtirish">
+          <span>🌙</span><span>Tungi rejim</span>
+        </button>
+        <button type="button" class="menu-toggle" aria-label="Menyu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero-pill">✉️ Aloqa</div>
+        <h1>Savol yoki takliflaringiz bormi?</h1>
+        <p>
+          Yangi retsept qo'shishni xohlaysizmi yoki Chef AI haqida fikringiz bormi?
+          Bizga xabar yozing, tez orada javob beramiz!
+        </p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container contact-grid">
+        <div class="form-card">
+          <h2 style="margin-bottom: 1rem;">Xabar yuborish</h2>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="c-name">Ismingiz</label>
+              <input type="text" id="c-name" placeholder="Ismingizni kiriting" required />
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email manzilingiz</label>
+              <input type="email" id="c-email" placeholder="example@mail.com" required />
+            </div>
+            <div class="form-group">
+              <label for="c-topic">Mavzu</label>
+              <select id="c-topic">
+                <option value="taklif">Yangi retsept taklifi</option>
+                <option value="hamkorlik">Hamkorlik</option>
+                <option value="savol">Texnik savol</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="c-msg">Xabaringiz</label>
+              <textarea id="c-msg" rows="4" placeholder="Fikringizni yozing..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Yuborish</button>
+          </form>
+          <div
+            id="contact-success"
+            style="display:none; margin-top:1rem; padding:0.9rem 1rem; border-radius:10px; background:var(--secondary-soft); color:var(--secondary); font-weight:600;"
+          >
+            Rahmat! Xabaringiz qabul qilindi. Tez orada siz bilan bog'lanamiz.
+          </div>
+        </div>
+
+        <div class="contact-list">
+          <div class="info-card">
+            <div class="info-icon">📍</div>
+            <h3>Manzil</h3>
+            <p>Toshkent shahri, Chilonzor tumani, Innovation Hub 14-uy</p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📞</div>
+            <h3>Telefon</h3>
+            <p>+998 90 123 45 67 (Dushanba – Shanba, 09:00 – 18:00)</p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📧</div>
+            <h3>Elektron pochta</h3>
+            <p>salom@chefai.uz</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Chef AI — Aqlli oshxona yordamchisi</span>
+      <span>Kirish · Taomlar (AI) · Aloqa · Yoqtirganlar</span>
+    </div>
+  </footer>
+
+  <script src="js/recipes-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

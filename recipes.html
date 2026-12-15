@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chef AI — Taomlar | Aqlli Retsept Qidiruvi</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">👨‍🍳</span>
+        <span class="brand-title">Chef <span class="brand-sub">AI</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Kirish</a></li>
+        <li><a href="recipes.html" class="nav-link active">Taomlar (AI)</a></li>
+        <li><a href="contact.html" class="nav-link">Aloqa</a></li>
+        <li>
+          <a href="likes.html" class="nav-link">
+            Yoqtirganlar <span class="like-count-badge" style="display:none;">0</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" aria-label="Rejimni almashtirish">
+          <span>🌙</span><span>Tungi rejim</span>
+        </button>
+        <button type="button" class="menu-toggle" aria-label="Menyu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="parallax-layer" aria-hidden="true">
+        <span class="parallax-item" data-parallax-speed="0.18" style="top: 12%; left: 5%;">🌿</span>
+        <span class="parallax-item" data-parallax-speed="-0.14" style="top: 18%; right: 6%;">🌶️</span>
+        <span class="parallax-item" data-parallax-speed="0.22" style="bottom: 12%; left: 8%;">🍅</span>
+        <span class="parallax-item" data-parallax-speed="-0.2" style="bottom: 16%; right: 7%;">🧄</span>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-pill">✨ Aqlli Oshxona Yordamchisi</div>
+        <h1>Muzlatkichda nima bor? <br />Chef AI taom topib beradi!</h1>
+        <p>
+          Uyingizdagi go'sht, sabzavot yoki kundalik mahsulotlarni yozing —
+          Chef AI sizga <strong>osondan qiyin darajagacha</strong> bo'lgan real taomlarni rasmlari bilan chiqarib beradi.
+        </p>
+
+        <div class="ai-panel">
+          <form id="ai-search-form" class="search-row">
+            <div class="input-wrap">
+              <input
+                type="text"
+                id="veg-input"
+                placeholder="Masalan: mol go'shti, kartoshka, piyoz, pishloq..."
+                autocomplete="off"
+              />
+            </div>
+            <button type="submit" class="btn btn-primary">✨ Taom topish</button>
+            <button type="button" id="surprise-btn" class="btn btn-ghost" title="Tasodifiy taom tavsiyasi">🎲 Tasodifiy</button>
+            <button type="button" id="clear-search-btn" class="btn btn-ghost">Tozalash</button>
+          </form>
+
+          <div class="chips-section">
+            <span class="chips-label">Tez tanlash (go'sht, kundalik mahsulotlar va sabzavotlar):</span>
+            <div id="veg-chips" class="chips-list"></div>
+          </div>
+        </div>
+
+        <div id="ai-status" class="ai-status hidden">
+          <span id="ai-status-text"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="recipes-section">
+      <div class="parallax-layer" aria-hidden="true">
+        <span class="parallax-item" data-parallax-speed="0.12" style="top: 8%; left: 2%;">🥕</span>
+        <span class="parallax-item" data-parallax-speed="-0.15" style="top: 28%; right: 2%;">🍋</span>
+        <span class="parallax-item" data-parallax-speed="0.16" style="top: 62%; left: 2.5%;">🥬</span>
+        <span class="parallax-item" data-parallax-speed="-0.12" style="bottom: 10%; right: 3%;">🌿</span>
+      </div>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Tavsiya etilgan taomlar</h2>
+            <p>Retseptlar avtomatik ravishda <strong>Oson → O'rta → Qiyin</strong> tartibida saralanadi</p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Qiyinlik darajasi">
+            <button type="button" class="filter-btn active" data-filter="all">Barchasi (Osondan Qiyin)</button>
+            <button type="button" class="filter-btn" data-filter="oson">🟢 Oson</button>
+            <button type="button" class="filter-btn" data-filter="orta">🟡 O'rta</button>
+            <button type="button" class="filter-btn" data-filter="qiyin">🔴 Qiyin</button>
+          </div>
+        </div>
+
+        <div class="category-bar" role="tablist" aria-label="Oshxona kategoriyalari">
+          <button type="button" class="cat-btn active" data-category="all">🍽️ Barcha kategoriyalar</button>
+          <button type="button" class="cat-btn" data-category="ozbek">🇺🇿 O'zbek oshxonasi</button>
+          <button type="button" class="cat-btn" data-category="fastfood">🍔 Fast Fud</button>
+          <button type="button" class="cat-btn" data-category="yevropa">🍝 Yevropa oshxonasi</button>
+          <button type="button" class="cat-btn" data-category="soglom">🥗 Sog'lom ovqat</button>
+        </div>
+
+        <div id="recipes-grid" class="recipes-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Chef AI — Aqlli oshxona yordamchisi</span>
+      <span>Kirish · Taomlar (AI) · Aloqa · Yoqtirganlar</span>
+    </div>
+  </footer>
+
+  <script src="js/recipes-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
